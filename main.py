@@ -108,7 +108,7 @@ def C(pos,legal,rt):
   if ch in"bB":B|=1<<i
   if ch in"wW":W|=1<<i
   if ch.isupper():K|=1<<i
- NB=5000+rt*8;best=legal[0];N=0
+ NB=6250+rt*10;best=legal[0];N=0
  for d in range(2,13):
   try:
    cur=None;bv=-100000;ms=[]
